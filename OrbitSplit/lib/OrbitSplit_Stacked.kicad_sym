@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(symbol "StackedConnector_20P_TBD_Upper"
+	(symbol "FH12-20S-0.5SH_Upper"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18,7 +18,7 @@
 				)
 			)
 		)
-		(property "Value" "StackedConnector_20P_TBD_Upper"
+		(property "Value" "FH12-20S-0.5SH(55)"
 			(at 0 14.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OrbitSplit_Stacked:StackedConnector_20P_TBD"
+		(property "Footprint" "Connector_FFC-FPC:Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal"
 			(at 0 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39,7 +39,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.hirose.com/en/product/series/FH12"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "TBD placeholder for upper/lower board-to-board connector (Upper side). Real part, mating height and pin assignment are NOT decided."
+		(property "Description" "Hirose FH12-20S-0.5SH(55) FFC/FPC connector, 20pin 0.5mm pitch, bottom contact, horizontal SMT (Upper board side, mounted on B.Cu). Stack height set by spacers, FFC cable interconnect."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61,7 +61,7 @@
 				)
 			)
 		)
-		(symbol "StackedConnector_20P_TBD_Upper_0_1"
+		(symbol "FH12-20S-0.5SH_Upper_0_1"
 			(rectangle
 				(start -12.7 13.97)
 				(end 12.7 -13.97)
@@ -74,7 +74,7 @@
 				)
 			)
 		)
-		(symbol "StackedConnector_20P_TBD_Upper_1_1"
+		(symbol "FH12-20S-0.5SH_Upper_1_1"
 			(pin passive line
 				(at -17.78 11.43 0)
 				(length 5.08)
@@ -438,7 +438,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "StackedConnector_20P_TBD_Lower"
+	(symbol "FH12-20S-0.5SH_Lower"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -454,7 +454,7 @@
 				)
 			)
 		)
-		(property "Value" "StackedConnector_20P_TBD_Lower"
+		(property "Value" "FH12-20S-0.5SH(55)"
 			(at 0 14.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -464,7 +464,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OrbitSplit_Stacked:StackedConnector_20P_TBD"
+		(property "Footprint" "Connector_FFC-FPC:Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal"
 			(at 0 -16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -475,7 +475,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.hirose.com/en/product/series/FH12"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -486,7 +486,7 @@
 				)
 			)
 		)
-		(property "Description" "TBD placeholder for upper/lower board-to-board connector (Lower side). Real part, mating height and pin assignment are NOT decided."
+		(property "Description" "Hirose FH12-20S-0.5SH(55) FFC/FPC connector, 20pin 0.5mm pitch, bottom contact, horizontal SMT (Lower board side, mounted on F.Cu). Stack height set by spacers, FFC cable interconnect."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -497,7 +497,7 @@
 				)
 			)
 		)
-		(symbol "StackedConnector_20P_TBD_Lower_0_1"
+		(symbol "FH12-20S-0.5SH_Lower_0_1"
 			(rectangle
 				(start -12.7 13.97)
 				(end 12.7 -13.97)
@@ -510,7 +510,7 @@
 				)
 			)
 		)
-		(symbol "StackedConnector_20P_TBD_Lower_1_1"
+		(symbol "FH12-20S-0.5SH_Lower_1_1"
 			(pin power_in line
 				(at -17.78 11.43 0)
 				(length 5.08)

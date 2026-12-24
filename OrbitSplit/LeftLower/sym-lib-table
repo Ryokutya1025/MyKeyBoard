@@ -1,5 +1,5 @@
 (sym_lib_table
 	(version 7)
 	(lib (name "OrbitSplit_Custom") (type "KiCad") (uri "${KIPRJMOD}/../../Symbol_FootPrint/OrbitSplitCustom/OrbitSplit_Custom.kicad_sym") (options "") (descr ""))
-	(lib (name "OrbitSplit_Stacked") (type "KiCad") (uri "${KIPRJMOD}/../lib/OrbitSplit_Stacked.kicad_sym") (options "") (descr "Stacked PCB connector placeholder (TBD)"))
+	(lib (name "OrbitSplit_Stacked") (type "KiCad") (uri "${KIPRJMOD}/../lib/OrbitSplit_Stacked.kicad_sym") (options "") (descr "OrbitSplit stacked-board FFC connector (Hirose FH12)"))
 )

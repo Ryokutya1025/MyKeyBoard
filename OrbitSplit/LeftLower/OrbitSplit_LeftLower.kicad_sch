@@ -9,7 +9,7 @@
 		(date "2026-12-24")
 		(rev "scaffold")
 		(company "Ryokutya")
-		(comment 1 "Split from MyKeyBoard single project; connector part TBD")
+		(comment 1 "Split from MyKeyBoard single project; J1 = Hirose FH12-20S-0.5SH(55) + FFC cable")
 		(comment 2 "Firmware: ZMK (planned)")
 		(comment 3 "MCU: MDBT50Q-1MV2 / nRF52840 (lower boards)")
 	)
@@ -1798,7 +1798,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OrbitSplit_Stacked:StackedConnector_20P_TBD_Lower"
+		(symbol "OrbitSplit_Stacked:FH12-20S-0.5SH_Lower"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1814,7 +1814,7 @@
 					)
 				)
 			)
-			(property "Value" "StackedConnector_20P_TBD_Lower"
+			(property "Value" "FH12-20S-0.5SH(55)"
 				(at 0 14.61 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1824,7 +1824,7 @@
 					)
 				)
 			)
-			(property "Footprint" "OrbitSplit_Stacked:StackedConnector_20P_TBD"
+			(property "Footprint" "Connector_FFC-FPC:Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal"
 				(at 0 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1835,7 +1835,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.hirose.com/en/product/series/FH12"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1846,7 +1846,7 @@
 					)
 				)
 			)
-			(property "Description" "TBD placeholder for upper/lower board-to-board connector (Lower side). Real part, mating height and pin assignment are NOT decided."
+			(property "Description" "Hirose FH12-20S-0.5SH(55) FFC/FPC connector, 20pin 0.5mm pitch, bottom contact, horizontal SMT (Lower board side, mounted on F.Cu). Stack height set by spacers, FFC cable interconnect."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1857,7 +1857,7 @@
 					)
 				)
 			)
-			(symbol "StackedConnector_20P_TBD_Lower_0_1"
+			(symbol "FH12-20S-0.5SH_Lower_0_1"
 				(rectangle
 					(start -12.7 13.97)
 					(end 12.7 -13.97)
@@ -1870,7 +1870,7 @@
 					)
 				)
 			)
-			(symbol "StackedConnector_20P_TBD_Lower_1_1"
+			(symbol "FH12-20S-0.5SH_Lower_1_1"
 				(pin power_in line
 					(at -17.78 11.43 0)
 					(length 5.08)
@@ -2336,12 +2336,7 @@
 			(symbol "PWR_FLAG_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 1.27)
-						(xy -1.016 1.905)
-						(xy 0 2.54)
-						(xy 1.016 1.905)
-						(xy 0 1.27)
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
 					)
 					(stroke
 						(width 0)
@@ -6365,7 +6360,7 @@
 		)
 	)
 	(symbol
-		(lib_id "OrbitSplit_Stacked:StackedConnector_20P_TBD_Lower")
+		(lib_id "OrbitSplit_Stacked:FH12-20S-0.5SH_Lower")
 		(at 111.76 271.78 0)
 		(unit 1)
 		(body_style 1)
@@ -6385,7 +6380,7 @@
 				)
 			)
 		)
-		(property "Value" "StackedConnector_20P_TBD_Lower"
+		(property "Value" "FH12-20S-0.5SH(55)"
 			(at 111.76 253.36999999999998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6395,7 +6390,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OrbitSplit_Stacked:StackedConnector_20P_TBD"
+		(property "Footprint" "Connector_FFC-FPC:Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal"
 			(at 111.76 271.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6417,7 +6412,7 @@
 				)
 			)
 		)
-		(property "Description" "TBD placeholder; real connector not selected"
+		(property "Description" "Hirose FH12-20S-0.5SH(55), 20pin 0.5mm FFC/FPC connector, bottom contact"
 			(at 111.76 271.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6497,7 +6492,7 @@
 			)
 		)
 	)
-	(text "J1: upper/lower connector (TBD part, tentative 20-pin assignment)"
+	(text "J1: Hirose FH12-20S-0.5SH(55) + FFC cable (20-pin assignment, see OrbitSplit/README.md)"
 		(exclude_from_sim no)
 		(at 66.76 251.45999999999998 0)
 		(effects
